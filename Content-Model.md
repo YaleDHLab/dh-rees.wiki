@@ -25,5 +25,5 @@ All posts assigned the `project` category will appear on the projects page of th
 All posts assigned the `featured-project` category will appear on the Featured Projects portion of the site (see below).
 If a project is also assigned the `selected-project` category will appear on the Selected Projects portion of the site (see below).
 
-![categories](https://github.com/YaleDHLab/dh-rees/blob/master/wiki_images/splash_page.jpg)
+![categories](https://github.com/YaleDHLab/dh-rees/blob/master/wiki_images/splash_page_resized.jpg)
 
