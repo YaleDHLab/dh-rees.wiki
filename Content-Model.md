@@ -15,15 +15,20 @@ The location(s) and styles of each post are dictated by the <i>categories</i> as
 The following supported categories have special meaning in the application:
 
 ## Projects Category
+
+Required fields:  
+  [x] [Featured Image](https://en.support.wordpress.com/featured-images/)  
+  [x] [Custom Field](https://www.elegantthemes.com/blog/tips-tricks/how-to-create-wordpress-custom-fields) project-author
+
 ```
 └── projects
     ├── project
     ├── featured-project
     └── showcase-project
 ```
-All posts assigned the `project` category will appear on the projects page of the site. 
-All posts assigned the `featured-project` category will appear on the Featured Projects portion of the site (see below).
-If a project is also assigned the `selected-project` category will appear on the Selected Projects portion of the site (see below).
+All posts assigned the `project` category will appear on the projects page of the site.  
+All posts assigned the `featured-project` category will appear on the Featured Projects portion of the site (see below).  
+All posts assigned the `selected-project` category will appear on the Selected Projects portion of the site (see below). 
 
 ![categories](https://github.com/YaleDHLab/dh-rees/blob/master/wiki_images/splash_page_resized.jpg)
 
