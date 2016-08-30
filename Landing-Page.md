@@ -1,5 +1,3 @@
-# Landing Page
-
 The landing page pulls content from several different posts to populate the following elements:
 
 ### FEATURE
