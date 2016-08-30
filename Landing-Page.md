@@ -20,7 +20,7 @@ Required fields:
   [ ] [Custom Field](https://www.elegantthemes.com/blog/tips-tricks/how-to-create-wordpress-custom-fields) project-author - A two or three word representation of the project's author  
   [ ] [Custom Field](https://www.elegantthemes.com/blog/tips-tricks/how-to-create-wordpress-custom-fields) project-blurb - A 10-20 word summary of the project to be displayed in smaller font in the showcase  
 
-### UPCOMING EVENTS
+### EVENTS
 
 The image within the "UPCOMING EVENTS" section is determined by the `showcase-event` category tag. The following fields are used to populate the Showcase Event:
 
