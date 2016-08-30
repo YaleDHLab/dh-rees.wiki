@@ -4,10 +4,10 @@ The Events displays all posts marked with the `event` category to populate a "Fe
 
 Posts with the category `featured-event` appear at the top of the page in the large image carousel. The following fields are used from those posts:
 
-Required fields:
-[ ] Title - A short title to be displayed at the top of the featured event gallery
-[ ] Featured Image - The image to be displayed in the gallery
-[ ] Custom Field event-blurb - A 10-20 word summary of the event that's displayed in the event gallery
+Required fields:  
+[ ] Title - A short title to be displayed at the top of the featured event gallery  
+[ ] Featured Image - The image to be displayed in the gallery  
+[ ] Custom Field event-blurb - A 10-20 word summary of the event that's displayed in the event gallery  
 
 ### Events Cards
 
