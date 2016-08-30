@@ -1,4 +1,4 @@
-# About page
+# About Page
 
 The about page pulls content from the post with the `about-text` category to populate one large text field and several "team member" cards.
 
