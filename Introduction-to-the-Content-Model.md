@@ -14,3 +14,14 @@ The location(s) and styles of each post are dictated by the <i>categories</i> as
 
 To style content for a particular page type, please consult the relevant page in this wiki.
 
+# Controlling content with custom fields
+
+Many of the posts use "Custom Fields" to identify pieces of metadata relevant for display purposes. For example, the site landing page contains two text boxes at the bottom of the page labelled "Mission" and "Connect":
+
+![misison and connect image](https://github.com/YaleDHLab/dh-rees/blob/master/wiki_images/mission_and_connect.png)
+
+The text for these boxes is determined by the two metadata fields within the "Landing Page" post:
+
+![misison and connect image](https://github.com/YaleDHLab/dh-rees/blob/master/wiki_images/mission_and_connect_metadata.png)
+
+For a full list of the metadata fields associated with each page type, please consult the relevant page within this wiki.
